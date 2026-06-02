@@ -1,0 +1,75 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "9d262ef139e8dbf0dc81",
+  "position": {
+    "x": 640.58612187389929,
+    "y": 300.09439943642127,
+    "z": 2000,
+    "height": 379.44628390278268,
+    "width": 598.74603733709057,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_predictions"
+                    }
+                  },
+                  "Property": "Location"
+                }
+              },
+              "queryRef": "gold_predictions.Location",
+              "nativeQueryRef": "Location",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasures"
+                    }
+                  },
+                  "Property": "Total Downtime"
+                }
+              },
+              "queryRef": "Allmeasures.Total Downtime",
+              "nativeQueryRef": "Total Downtime"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Allmeasures"
+                  }
+                },
+                "Property": "Total Downtime"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

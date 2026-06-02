@@ -1,0 +1,75 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "7aa277409f95c8046a6d",
+  "position": {
+    "x": 40.397323001056712,
+    "y": 300.09439943642127,
+    "z": 1000,
+    "height": 379.44628390278268,
+    "width": 561.23423740753788,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_predictions"
+                    }
+                  },
+                  "Property": "MachineType"
+                }
+              },
+              "queryRef": "gold_predictions.MachineType",
+              "nativeQueryRef": "MachineType",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasures"
+                    }
+                  },
+                  "Property": "Total Output"
+                }
+              },
+              "queryRef": "Allmeasures.Total Output",
+              "nativeQueryRef": "Total Output"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Allmeasures"
+                  }
+                },
+                "Property": "Total Output"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

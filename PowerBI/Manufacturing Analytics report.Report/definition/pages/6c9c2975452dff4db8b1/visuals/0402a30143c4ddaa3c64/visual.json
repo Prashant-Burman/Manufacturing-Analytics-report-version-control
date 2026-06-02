@@ -1,0 +1,160 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "0402a30143c4ddaa3c64",
+  "position": {
+    "x": 101.44781437385939,
+    "y": 140.60311114973493,
+    "z": 0,
+    "height": 193.99669766229252,
+    "width": 396.89232641001126,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_predictions"
+                    }
+                  },
+                  "Property": "MachineType"
+                }
+              },
+              "queryRef": "gold_predictions.MachineType",
+              "nativeQueryRef": "MachineType",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasures"
+                    }
+                  },
+                  "Property": "Total Output"
+                }
+              },
+              "queryRef": "Allmeasures.Total Output",
+              "nativeQueryRef": "Total Output"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasures"
+                    }
+                  },
+                  "Property": "Total Downtime"
+                }
+              },
+              "queryRef": "Allmeasures.Total Downtime",
+              "nativeQueryRef": "Total Downtime"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasures"
+                    }
+                  },
+                  "Property": "Avg Efficiency"
+                }
+              },
+              "queryRef": "Allmeasures.Avg Efficiency",
+              "nativeQueryRef": "Avg Efficiency"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c6e9b457adaeb958f9e9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "gold_predictions"
+              }
+            },
+            "Property": "MachineType"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4610da8d73304a19defb",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasures"
+              }
+            },
+            "Property": "Total Output"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1b525ef1a44671d548d6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasures"
+              }
+            },
+            "Property": "Total Downtime"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "74f454f68528e7fc5a00",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasures"
+              }
+            },
+            "Property": "Avg Efficiency"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

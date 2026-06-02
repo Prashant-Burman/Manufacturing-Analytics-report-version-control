@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/Manufacturing_Fabric_Dev;initial catalog=Manufacturing_Gold_Analytics_Model;access mode=readonly;integrated security=ClaimsToken;semanticmodelid=cce12dbd-ce7e-4f00-ba98-da76e355f44f"
+    }
+  }
+}
