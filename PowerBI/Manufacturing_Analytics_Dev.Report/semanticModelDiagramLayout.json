@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 436.79998779296875,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 49.999999999999986,
+            "y": 114.11884566694438
+          },
+          "nodeIndex": "dim_date",
+          "nodeLineageTag": "7f6e1809-284c-4707-8cf5-e5b00f44940c",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 334.20225510460887,
+            "y": -0.11331242136337494
+          },
+          "nodeIndex": "gold_predictions",
+          "nodeLineageTag": "95b9e1ba-37d3-4d89-90fd-e9129af04bc1",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 618.41040181545577,
+            "y": -3.6213022308589871
+          },
+          "nodeIndex": "silver_machines",
+          "nodeLineageTag": "348057ca-6fae-49c7-9de7-c2f0573c3402",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 902.62216291713673,
+            "y": -50
+          },
+          "nodeIndex": "silver_users",
+          "nodeLineageTag": "f3a6318f-1508-4ab6-b2b9-45eb549ee547",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1136.6221629171368,
+            "y": 142.05942283347218
+          },
+          "nodeIndex": "Allmeasure",
+          "nodeLineageTag": "4af44534-8fdb-496c-82f5-6ba953a7d1be",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1420.6221629171368,
+            "y": 142.05942283347218
+          },
+          "nodeIndex": "date",
+          "nodeLineageTag": "92967764-c87b-49ba-a9ba-abe55a69ebd1",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 5
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

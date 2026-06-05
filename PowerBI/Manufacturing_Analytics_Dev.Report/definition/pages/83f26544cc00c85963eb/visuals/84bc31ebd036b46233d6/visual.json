@@ -1,0 +1,185 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "84bc31ebd036b46233d6",
+  "position": {
+    "x": 27.748134572588032,
+    "y": 276.27490509228954,
+    "z": 1,
+    "height": 387.26744338264166,
+    "width": 638.20709516952479,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_predictions"
+                    }
+                  },
+                  "Property": "MachineID"
+                }
+              },
+              "queryRef": "gold_predictions.MachineID",
+              "nativeQueryRef": "MachineID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_predictions"
+                    }
+                  },
+                  "Property": "Failure_Risk"
+                }
+              },
+              "queryRef": "gold_predictions.Failure_Risk",
+              "nativeQueryRef": "Failure_Risk"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_predictions"
+                    }
+                  },
+                  "Property": "Output"
+                }
+              },
+              "queryRef": "gold_predictions.Output",
+              "nativeQueryRef": "Output"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_predictions"
+                    }
+                  },
+                  "Property": "Downtime"
+                }
+              },
+              "queryRef": "gold_predictions.Downtime",
+              "nativeQueryRef": "Downtime"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_predictions"
+                    }
+                  },
+                  "Property": "HighDowntimeFlag"
+                }
+              },
+              "queryRef": "Sum(gold_predictions.HighDowntimeFlag)",
+              "nativeQueryRef": "HighDowntimeFlag"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "efa9e8d25f69c892d928",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "gold_predictions"
+              }
+            },
+            "Property": "Failure_Risk"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "g",
+              "Entity": "gold_predictions",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "And": {
+                  "Left": {
+                    "Comparison": {
+                      "ComparisonKind": 1,
+                      "Left": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "g"
+                            }
+                          },
+                          "Property": "Failure_Risk"
+                        }
+                      },
+                      "Right": {
+                        "Literal": {
+                          "Value": "0.7D"
+                        }
+                      }
+                    }
+                  },
+                  "Right": {
+                    "Comparison": {
+                      "ComparisonKind": 1,
+                      "Left": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "g"
+                            }
+                          },
+                          "Property": "Failure_Risk"
+                        }
+                      },
+                      "Right": {
+                        "Literal": {
+                          "Value": "0.7D"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

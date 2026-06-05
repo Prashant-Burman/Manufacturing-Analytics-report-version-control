@@ -1,0 +1,160 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "ed129f625a03cc9e1a19",
+  "position": {
+    "x": 101.44781437385939,
+    "y": 140.60311114973493,
+    "z": 0,
+    "height": 193.99669766229252,
+    "width": 396.89232641001126,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_predictions"
+                    }
+                  },
+                  "Property": "MachineType"
+                }
+              },
+              "queryRef": "gold_predictions.MachineType",
+              "nativeQueryRef": "MachineType",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasure"
+                    }
+                  },
+                  "Property": "Total Output"
+                }
+              },
+              "queryRef": "Allmeasure.Total Output",
+              "nativeQueryRef": "Total Output1"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasure"
+                    }
+                  },
+                  "Property": "Total Downtime"
+                }
+              },
+              "queryRef": "Allmeasure.Total Downtime",
+              "nativeQueryRef": "Total Downtime1"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasure"
+                    }
+                  },
+                  "Property": "Avg Efficiency"
+                }
+              },
+              "queryRef": "Allmeasure.Avg Efficiency",
+              "nativeQueryRef": "Avg Efficiency1"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b7eaea1bd5c1b376d702",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "gold_predictions"
+              }
+            },
+            "Property": "MachineType"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e5009a725129140b08c4",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasure"
+              }
+            },
+            "Property": "Total Output"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c3a01cfdd460744e8907",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasure"
+              }
+            },
+            "Property": "Total Downtime"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f22884fe5510e7c00676",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasure"
+              }
+            },
+            "Property": "Avg Efficiency"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

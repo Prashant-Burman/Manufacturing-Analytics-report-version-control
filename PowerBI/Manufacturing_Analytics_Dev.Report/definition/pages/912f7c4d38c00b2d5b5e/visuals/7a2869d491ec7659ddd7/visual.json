@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "7a2869d491ec7659ddd7",
+  "position": {
+    "x": 39.822222222222223,
+    "y": 110.93333333333334,
+    "z": 0,
+    "height": 143.64444444444445,
+    "width": 1200.3555555555556,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasure"
+                    }
+                  },
+                  "Property": "Total Output"
+                }
+              },
+              "queryRef": "Allmeasure.Total Output",
+              "nativeQueryRef": "Total Output1"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasure"
+                    }
+                  },
+                  "Property": "Total Downtime"
+                }
+              },
+              "queryRef": "Allmeasure.Total Downtime",
+              "nativeQueryRef": "Total Downtime1"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasure"
+                    }
+                  },
+                  "Property": "Avg Efficiency"
+                }
+              },
+              "queryRef": "Allmeasure.Avg Efficiency",
+              "nativeQueryRef": "Avg Efficiency1"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Allmeasure"
+                    }
+                  },
+                  "Property": "Failure Risk Avg"
+                }
+              },
+              "queryRef": "Allmeasure.Failure Risk Avg",
+              "nativeQueryRef": "Failure Risk Avg1"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Allmeasure"
+                  }
+                },
+                "Property": "Total Output"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c0363cdb2864a4c30994",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasure"
+              }
+            },
+            "Property": "Total Output"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "be64f49f3a44de030db0",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasure"
+              }
+            },
+            "Property": "Total Downtime"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "84daff041be7a815854a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasure"
+              }
+            },
+            "Property": "Avg Efficiency"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f9a666764b2dbde46153",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Allmeasure"
+              }
+            },
+            "Property": "Failure Risk Avg"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
